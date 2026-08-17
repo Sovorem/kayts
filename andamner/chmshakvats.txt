@@ -1,0 +1,100 @@
+ՉՄՇԱԿՎԱԾ ԱՆԴԱՄՆԵՐԻ ՏՎՅԱԼՆԵՐ - TODO: ՆՈՐ ԱՆԴԱՄՆԵՐԸ ՄԱՔՐԵՆ
+
+Աիդա Ստեփանյան, aida.stepanyan@example.com, Անցագիր: K-1083
+Ռոզա Ազիզյան, roza.azizyan@example.com, Քարտ: 4111-9147-9590-7710, Նշում: Լաբորատորիայի զոդիչը միշտ ինքն է վերցնում։, Ալերգիա: ընկույզ
+Նելլի Ազիզյան, nelli.azizyan@example.com, Նշում: 3D տպիչի թելը միշտ վերջացնում է։
+Վարուժան Բաղդասարյան, varuzhan.baghdasaryan@example.com, Քարտ: 4111-7557-7438-5770, Թիմ: անվավոր
+Հենրիկ Խաչատրյան, henrik.khachatryan@example.com, Հեռախոս: +374 91 516431, Անդամ է սկսած: 2024
+Նելլի Վարդանյան, nelli.vardanyan@example.com, Նշում: Ակումբի ամենաարագ ծրագրավորողն է։
+benik.stepanyan@example.com, Նշում: Սիրում է ռոբոտներ ու արագ կոդ գրել։
+Լիանա Մարտիրոսյան, liana.martirosyan@example.com, Վերջին մուտք: 2026-08-25, Վերջին մուտք: 2026-05-19
+Էմմա Փիլիպոսյան, emma.piliposyan@example.com, Անցագիր: K-1817
+Ալիսա Բաղդասարյան, alisa.baghdasaryan@example.com, Սիրած գործիք: մուլտիմետր
+Ստելլա Ասատրյան, stella.asatryan@example.com, Հեռախոս: 094-53-20-34, Վերջին մուտք: 2026-04-14
+Կամո Ղազարյան, kamo.ghazaryan@example.com, Նշում: Միշտ ուշանում է թիմային հանդիպումներից։
+Մարկոս Հակոբյան, markos.hakobyan@example.com, Դեր: խմբագիր
+Հմայակ Պետրոսյան, hmayak.petrosyan@example.com, Թիմ: բազուկ
+Լալա Ալեքսանյան, lala.aleqsanyan@example.com, Դեր: խմբագիր
+Դիանա Վարդանյան, diana.vardanyan@example.com, Դեր: խմբագիր, Ալերգիա: փոշի
+Սյուզի Խաչատրյան, syuzi.khachatryan@example.com, Թիմ: անվավոր
+Մանվել Մարտիրոսյան, manvel.martirosyan@example.com, Վերջին մուտք: 2026-05-17
+Հակոբ Ազիզյան, hakob.azizyan@example.com, Հեռախոս: +374 55 511790, Թիմ: դրոն
+Սոս Կարապետյան, sos.karapetyan@example.com, Հեռախոս: 077-82-62-40, Անցագիր: K-1166
+Մոնիկա Մուրադյան, monika.muradyan@example.com, Հեռախոս: 093-84-94-56, Անդամ է սկսած: 2026
+benik.karapetyan@example.com, Անցագիր: K-1848
+Բենիկ Մինասյան, benik.minasyan@example.com, Հեռախոս: 098-30-45-76, Նշում: 3D տպիչի թելը միշտ վերջացնում է։
+Սոֆի Ղազարյան, sofi.ghazaryan@example.com, Անցագիր: K-1625, Վերջին մուտք: 2026-03-17
+Մարատ Փիլիպոսյան, marat.piliposyan@example.com, Անդամ է սկսած: 2024, Վերջին մուտք: 2026-07-17
+Մերի Խաչատրյան, meri.khachatryan@example.com, Անցագիր: K-1618
+Հակոբ Ալեքսանյան, hakob.aleqsanyan@example.com, Անցագիր: K-1431, Վերջին մուտք: 2026-05-25
+Հմայակ Հարությունյան, hmayak.harutyunyan@example.com, Քարտ: 4111-4248-8701-5011, Անդամ է սկսած: 2022
+Անուշիկ Հովհաննիսյան, anushik.hovhannisyan@example.com, Քարտ: 4111-3269-2191-9263, Վերջին մուտք: 2026-08-17
+Սոս Փիլիպոսյան, sos.piliposyan@example.com, Հեռախոս: 098-83-34-31, Անցագիր: K-1617
+lala.zaqaryan@example.com, Սիրած գործիք: 3D տպիչ
+Կարինա Գրիգորյան, karina.grigoryan@example.com, Անցագիր: K-1444
+Ռոբերտ Փիլիպոսյան, robert.piliposyan@example.com, Հեռախոս: +374 77 338835, Անցագիր: K-1274
+Հեղինե Ալեքսանյան, heghine.aleqsanyan@example.com, ՀԾՀ: 3589253018, Դեր: ադմին, Ալերգիա: ընկույզ
+Ռոզա Սարգսյան, roza.sargsyan@example.com, Թիմ: բազուկ, Թիմ: բազուկ
+Արսինե Գրիգորյան, arsine.grigoryan@example.com, Դեր: անդամ, Վերջին մուտք: 2026-05-13
+Սոֆի Զաքարյան, sofi.zaqaryan@example.com, Քարտ: 4111-2878-1534-2556, Սիրած գործիք: 3D տպիչ
+Բորիս Ասատրյան, boris.asatryan@example.com, Նշում: 3D տպիչի թելը միշտ վերջացնում է։
+Հայկազ Մանուկյան, haykaz.manukyan@example.com, Հեռախոս: 094-28-48-22, Նշում: Սիրում է ռոբոտներ ու արագ կոդ գրել։
+Էմմա Ավետիսյան, emma.avetisyan@example.com, Անդամ է սկսած: 2026
+Աիդա Մուրադյան, aida.muradyan@example.com, Անդամ է սկսած: 2021
+Լաուրա Մանուկյան, laura.manukyan@example.com, Նշում: Ակումբի ամենաարագ ծրագրավորողն է։
+Էլինա Հակոբյան, elina.hakobyan@example.com, Դեր: անդամ
+Լուսյա Կարապետյան, lusya.karapetyan@example.com, Անդամ է սկսած: 2022
+Սյուզի Սարգսյան, syuzi.sargsyan@example.com, Քարտ: 4111-4767-7890-7292, Թիմ: բազուկ, Թիմ: դրոն
+lusi.manukyan@example.com, Քարտ: 4111-5524-3138-4120, Վերջին մուտք: 2026-08-20, Ալերգիա: չկա
+Հրաչ Ալեքսանյան, hrach.aleqsanyan@example.com, Անցագիր: K-1172, Վերջին մուտք: 2026-07-28
+Արտյոմ Եղիազարյան, artyom.eghiazaryan@example.com, Վերջին մուտք: 2026-06-17
+Սյուզի Ներսիսյան, syuzi.nersisyan@example.com, Հեռախոս: +374 96 811323, Վերջին մուտք: 2026-07-22
+Լիանա Դանիելյան, liana.danielyan@example.com, ՀԾՀ: 1589921915, Անցագիր: K-1830
+Հրաչ Գրիգորյան, hrach.grigoryan@example.com, ՀԾՀ: 9570057047, Թիմ: անվավոր
+Անգին Պետրոսյան, angin.petrosyan@example.com, Հեռախոս: 098-17-62-68, Սիրած shell-ը: sh
+Նարա Բաղդասարյան, nara.baghdasaryan@example.com, Թիմ: դրոն
+Ռոբերտ Մկրտչյան, robert.mkrtchyan@example.com, Թիմ: անվավոր
+Սոֆի Մարտիրոսյան, sofi.martirosyan@example.com, Թիմ: դրոն, Վերջին մուտք: 2026-04-12
+Արտյոմ Պետրոսյան, artyom.petrosyan@example.com, Հեռախոս: +374 93 763323, Անցագիր: K-1762
+Ռոզա Վարդանյան, roza.vardanyan@example.com, ՀԾՀ: 7121636422, Թիմ: դրոն, Թիմ: անվավոր
+vardges.danielyan@example.com, Քարտ: 4111-2899-7102-5316, Անցագիր: K-1171, Թիմ: բազուկ
+Անժելա Ղազարյան, anzhela.ghazaryan@example.com, Անցագիր: K-1266, Ալերգիա: չկա
+Սերոբ Մարտիրոսյան, serob.martirosyan@example.com, Անցագիր: K-1167
+Հռիփսիմե Ստեփանյան, hripsime.stepanyan@example.com, Վերջին մուտք: 2026-07-28
+Սաթենիկ Գրիգորյան, satenik.grigoryan@example.com, Անցագիր: K-1642
+Անուշիկ Ավետիսյան, anushik.avetisyan@example.com, Թիմ: անվավոր
+Մերի Կարապետյան, meri.karapetyan@example.com, Հեռախոս: +374 99 125195, Անցագիր: K-1242
+Լիանա Հովհաննիսյան, liana.hovhannisyan@example.com, Դեր: անդամ
+Էմմա Պետրոսյան, emma.petrosyan@example.com, Քարտ: 4111-8097-4117-4190, Անցագիր: K-1287
+Օննիկ Դանիելյան, onnik.danielyan@example.com, Վերջին մուտք: 2026-05-22
+zhora.manukyan@example.com, Քարտ: 4111-5226-8641-3838, Թիմ: դրոն
+Կարո Մինասյան, karo.minasyan@example.com, Հեռախոս: +374 43 835111, Անդամ է սկսած: 2023, Ալերգիա: ընկույզ
+emma.stepanyan@example.com, Հեռախոս: +374 43 503229, Անցագիր: K-1330, Թիմ: անվավոր
+Ռաֆիկ Ասատրյան, rafik.asatryan@example.com, Հեռախոս: 096-57-18-47, Դեր: խմբագիր, Վերջին մուտք: 2026-06-23
+Լուսի Հովհաննիսյան, lusi.hovhannisyan@example.com, Հեռախոս: +374 43 738617, Դեր: խմբագիր, Ալերգիա: փոշի
+Անգին Հարությունյան, angin.harutyunyan@example.com, Քարտ: 4111-8884-3566-1623, Անդամ է սկսած: 2023
+Հրաչ Մինասյան, hrach.minasyan@example.com, Դեր: անդամ
+Լալա Բաղդասարյան, lala.baghdasaryan@example.com, Հեռախոս: +374 96 190108, Սիրած գործիք: մուլտիմետր
+Արտյոմ Մարտիրոսյան, artyom.martirosyan@example.com, Թիմ: բազուկ
+Անժելա Ասատրյան, anzhela.asatryan@example.com, Անդամ է սկսած: 2023
+derenik.sargsyan@example.com, Անցագիր: K-1125
+Վիկտոր Մարտիրոսյան, viktor.martirosyan@example.com, Նշում: Սիրում է ռոբոտներ ու արագ կոդ գրել։
+Վիկտոր Փիլիպոսյան, viktor.piliposyan@example.com, Քարտ: 4111-1185-3066-7524, Թիմ: բազուկ
+Կարինա Հակոբյան, karina.hakobyan@example.com, ՀԾՀ: 7220362439, Դեր: ադմին
+Նելլի Ներսիսյան, nelli.nersisyan@example.com, Թիմ: անվավոր
+Օննիկ Մուրադյան, onnik.muradyan@example.com, Անդամ է սկսած: 2025
+Ռուդիկ Ղազարյան, rudik.ghazaryan@example.com, Անցագիր: K-1499
+alina.hovhannisyan@example.com, Քարտ: 4111-8037-1666-1768, Սիրած գործիք: օսցիլոսկոպ
+robert.stepanyan@example.com, Հեռախոս: +374 99 717009, Անցագիր: K-1448
+lala.khachatryan@example.com, ՀԾՀ: 2872864264, Անդամ է սկսած: 2023
+Օննիկ Մանուկյան, onnik.manukyan@example.com, Քարտ: 4111-9228-9126-3115, Սիրած գործիք: զոդիչ
+Հովիկ Բաղդասարյան, hovik.baghdasaryan@example.com, Թիմ: անվավոր
+Կարո Գրիգորյան, karo.grigoryan@example.com, Թիմ: դրոն
+Անգին Մուրադյան, angin.muradyan@example.com, Սիրած գործիք: զոդիչ, Թիմ: բազուկ
+hrach.avetisyan@example.com, Հեռախոս: 098-91-83-95, Վերջին մուտք: 2026-05-18
+Լաուրա Պետրոսյան, laura.petrosyan@example.com, Հեռախոս: 055-48-72-33, Թիմ: անվավոր, Թիմ: դրոն
+Իննա Մինասյան, inna.minasyan@example.com, Հեռախոս: 077-96-42-78, Սիրած գործիք: մուլտիմետր, Թիմ: անվավոր
+Սյուզի Եղիազարյան, syuzi.eghiazaryan@example.com, Հեռախոս: 098-36-21-29, Սիրած shell-ը: sh
+Սուսաննա Վարդանյան, susanna.vardanyan@example.com, Սիրած գործիք: լազերային կտրիչ
+Դերենիկ Հովհաննիսյան, derenik.hovhannisyan@example.com, Թիմ: անվավոր
+Հռիփսիմե Ղազարյան, hripsime.ghazaryan@example.com, Դեր: ադմին
